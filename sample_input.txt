@@ -1,0 +1,16 @@
+2
+B1 1000
+B2 700
+4
+Medicine_kits 20.0 90 10
+Water_purifiers 8.0 55 20
+Tarpaulin_packs 12.5 40 30
+Baby_food_cartons 5.0 65 25
+3
+Rice rice 900 8
+Drinking_water water 700 10
+Lentils other 500 6
+3
+U1 12000 400 250
+U2 8500 300 180
+U3 6000 250 150
